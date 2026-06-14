@@ -2,7 +2,7 @@
 
 Hands-on LLM engineering: prompt design, function calling, RAG, fine-tuning and production patterns — built with Ollama and open-source models.
 
-This repository documents my learning path from Senior Data Scientist to Applied AI Engineer specialized in LLMs and Generative AI systems. Every project is production-oriented: no toy examples, no API wrappers with a thin layer on top.
+This repository documents my learning path in LLMs and Generative AI systems. Every project is production-oriented: no toy examples, no API wrappers with a thin layer on top.
 
 ## Stack
 
@@ -38,4 +38,4 @@ Each project follows the same structure:
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/rubende/)
-- [Google Scholar](https://scholar.google.com)
+- [Google Scholar](https://scholar.google.com/citations?user=O7m9od8AAAAJ&hl=es)
